@@ -38,6 +38,21 @@ Live Dashboard
 
 https://ais-pre-3vzuxulhwemv5keunuve2k-633676899881.asia-southeast1.run.app/
 
+Survey Questionnaire Web Application
+
+A web-based questionnaire developed to collect survey responses for the research project on digital loan usage and repayment challenges in Kerala.
+
+Purpose
+
+- Collect responses from participants across Kerala.
+- Understand digital loan awareness and usage.
+- Study repayment difficulties and loan app-related concerns.
+- Gather public opinions on digital lending practices.
+
+Live Questionnaire
+
+"Open Survey Questionnaire" (https://kerala-loan-insight-map.lovable.app/survey)
+
 Project Type
 
 Academic Group Project – Data Analytics
